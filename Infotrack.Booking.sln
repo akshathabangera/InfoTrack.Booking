@@ -7,10 +7,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infotrack.Booking.Api", "In
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infotrack.Booking.Application", "..\..\InfoTrack\InfoTrack.Booking.Application\Infotrack.Booking.Application.csproj", "{783D343C-8B21-9B6D-9AD5-F4EB6BD56FB7}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
-	ProjectSection(SolutionItems) = preProject
-		InfoTrack.Booking.Domain\Infotrack.Booking.Domain.csproj = InfoTrack.Booking.Domain\Infotrack.Booking.Domain.csproj
-	EndProjectSection
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infotrack.Booking.Domain", "..\..\InfoTrack\InfoTrack.Booking.Domain\Infotrack.Booking.Domain.csproj", "{4FA21D28-9553-CE15-2F24-00D337CFD003}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -26,6 +23,10 @@ Global
 		{783D343C-8B21-9B6D-9AD5-F4EB6BD56FB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{783D343C-8B21-9B6D-9AD5-F4EB6BD56FB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{783D343C-8B21-9B6D-9AD5-F4EB6BD56FB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FA21D28-9553-CE15-2F24-00D337CFD003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FA21D28-9553-CE15-2F24-00D337CFD003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FA21D28-9553-CE15-2F24-00D337CFD003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FA21D28-9553-CE15-2F24-00D337CFD003}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
