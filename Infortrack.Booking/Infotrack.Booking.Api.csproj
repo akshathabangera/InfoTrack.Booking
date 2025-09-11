@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\Users\bangeraa-admin\source\repos\InfoTrack\InfoTrack.Booking.Application\Infotrack.Booking.Application.csproj" />
+    <ProjectReference Include="..\..\..\..\Users\bangeraa-admin\source\repos\InfoTrack\InfoTrack.Booking.Domain\Infotrack.Booking.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
