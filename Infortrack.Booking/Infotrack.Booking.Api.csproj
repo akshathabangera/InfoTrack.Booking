@@ -11,8 +11,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\..\..\Users\bangeraa-admin\source\repos\InfoTrack\InfoTrack.Booking.Application\Infotrack.Booking.Application.csproj" />
-    <ProjectReference Include="..\..\..\..\Users\bangeraa-admin\source\repos\InfoTrack\InfoTrack.Booking.Domain\Infotrack.Booking.Domain.csproj" />
+    <ProjectReference Include="..\..\..\InfoTrack\InfoTrack.Booking.Application\Infotrack.Booking.Application.csproj" />
+    <ProjectReference Include="..\..\..\InfoTrack\InfoTrack.Booking.Domain\Infotrack.Booking.Domain.csproj" />
   </ItemGroup>
 
 </Project>
